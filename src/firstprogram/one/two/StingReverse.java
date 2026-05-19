@@ -7,6 +7,7 @@ package firstprogram.one.two;
 import java.util.Scanner;
 
 // testing
+// test 2
 /**
  *
  * @author pate1823
